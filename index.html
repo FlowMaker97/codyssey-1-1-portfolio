@@ -8,22 +8,7 @@
   <title>최승민 | 포트폴리오</title>
   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
   <!-- 첫 페인트 전에 테마를 맞춥니다. 저장값이 없으면 시스템 설정을 따릅니다. 이후 동작은 js/main.js가 담당합니다. -->
-  <script>
-    try {
-      const savedTheme = localStorage.getItem('portfolio-theme');
-      const systemDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
-      const initialTheme = savedTheme === 'dark' || savedTheme === 'light'
-        ? savedTheme
-        : (systemDark ? 'dark' : 'light');
-      document.documentElement.setAttribute('data-theme', initialTheme);
-      const themeMeta = document.querySelector('meta[name="theme-color"]');
-      if (themeMeta) {
-        themeMeta.setAttribute('content', initialTheme === 'dark' ? '#121614' : '#f3efe7');
-      }
-    } catch (error) {
-      document.documentElement.setAttribute('data-theme', 'light');
-    }
-  </script>
+  <script src="js/theme-init.js"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+KR:wght@400;500;600;700&family=Noto+Serif+KR:wght@600;700&display=swap" rel="stylesheet">
