@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-labelledby="profileTitle profileDesc">
+  <title id="profileTitle">최승민 프로필 일러스트</title>
+  <desc id="profileDesc">청록색 배경 위에 추상적인 인물과 공책, 막대그래프가 있는 기하학적 초상.</desc>
+  <defs>
+    <clipPath id="portrait-clip">
+      <circle cx="200" cy="186" r="132"/>
+    </clipPath>
+  </defs>
+  <rect width="400" height="400" rx="48" fill="#123f3c"/>
+  <circle cx="332" cy="58" r="22" fill="#1b564f"/>
+  <circle cx="58" cy="78" r="7" fill="#c4622d"/>
+  <circle cx="200" cy="186" r="148" fill="none" stroke="#1e5c56" stroke-width="8"/>
+  <g clip-path="url(#portrait-clip)">
+    <circle cx="200" cy="186" r="132" fill="#f6f1e7"/>
+    <path d="M78 318c18-62 62-96 122-96s104 34 122 96v90H78z" fill="#0e6b64"/>
+    <path d="M176 214c0-10 10-18 24-18s24 8 24 18v28c0 12-10 20-24 20s-24-8-24-20z" fill="#efc2a0"/>
+    <circle cx="200" cy="168" r="62" fill="#efc2a0"/>
+    <path d="M138 176c2-58 28-90 62-90s60 32 62 90c-8-18-18-28-30-34-10 18-22 26-32 26s-22-8-32-26c-12 6-22 16-30 34z" fill="#2a211c"/>
+    <path d="M142 168c-4 22 0 48 10 66 2-28 6-50 12-70-8 0-16 2-22 4z" fill="#2a211c"/>
+    <path d="M258 168c4 22 0 48-10 66-2-28-6-50-12-70 8 0 16 2 22 4z" fill="#2a211c"/>
+    <ellipse cx="178" cy="172" rx="5" ry="6" fill="#2a211c"/>
+    <ellipse cx="224" cy="172" rx="5" ry="6" fill="#2a211c"/>
+    <circle cx="180" cy="170" r="1.6" fill="#f6f1e7"/>
+    <circle cx="226" cy="170" r="1.6" fill="#f6f1e7"/>
+    <path d="M198 182c2 8 2 13 0 17" fill="none" stroke="#e0a888" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M182 202c9 10 27 10 36 0" fill="none" stroke="#a8644c" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(38 278)">
+    <rect width="86" height="62" rx="8" fill="#f7f1e6"/>
+    <rect x="8" y="10" width="32" height="42" rx="2" fill="#fffdf8"/>
+    <rect x="46" y="10" width="32" height="42" rx="2" fill="#fffdf8"/>
+    <path d="M40 8v46" stroke="#c4622d" stroke-width="3" stroke-linecap="round"/>
+    <path d="M14 22h20M14 30h16M52 22h20M52 30h14" stroke="#e4d3bf" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(286 286)">
+    <path d="M4 78h78" stroke="#f6f1e7" stroke-width="2" stroke-linecap="round" opacity="0.45"/>
+    <rect x="8" y="40" width="14" height="34" rx="3" fill="#f3d2b0"/>
+    <rect x="32" y="22" width="14" height="52" rx="3" fill="#e7a36a"/>
+    <rect x="56" y="6" width="14" height="68" rx="3" fill="#c4622d"/>
+  </g>
+  <text x="36" y="58" fill="#f6f1e7" font-family="Georgia, serif" font-size="22" font-weight="700">UOP</text>
+</svg>
