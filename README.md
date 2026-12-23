@@ -132,9 +132,9 @@ Formspree 주소는 브라우저에 공개되는 값입니다. 비밀 키를 이
 
 이후 `js/main.js`의 `bindTheme`이 같은 값을 `state.theme`에 넣고 버튼 문구를 맞춥니다. 기기 설정이 바뀌면 `change` 이벤트로 화면을 다시 맞춥니다. 테마 버튼을 누르면 `state.theme.mode`를 바꾸고, `source`를 `user`로 고정한 뒤 `data-theme`을 갱신하고 `localStorage`에 저장합니다. 그때부터는 저장값을 유지하며 기기 설정을 따라가지 않습니다.
 
-## 자리표시자 메일
+## 연락 메일
 
-연락처는 실제 주소가 아니라 `contact@example.com`입니다. 본인 주소로 바꿀 때는 `index.html`에서 `contact@example.com`을 모두 찾아 바꿉니다. 푸터의 `mailto:` 링크와 연락 섹션의 안내 문장이 함께 있습니다.
+연락 섹션과 푸터의 메일 주소는 `uil99900777@gmail.com`입니다. 주소를 바꿀 때는 `index.html`에서 이 값을 찾아 바꿉니다. 푸터의 `mailto:` 링크와 연락 섹션의 안내 문장이 함께 있습니다.
 
 ## GitHub API
 
